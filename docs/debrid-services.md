@@ -11,7 +11,7 @@ Services marked 🔗 contain my personal referral links. This does not affect wh
 
 ## Debrid Services
 
-- ⭐ **[TorBox](https://torbox.app/subscription?referral=6ac0930c-c3d5-4407-b225-0c6eb160520e)** 🔗
+- ⭐ **[TorBox](https://torbox.app/)**
 - [Real-Debrid](http://real-debrid.com/?id=15715176) 🔗
 - [Premiumize](https://www.premiumize.me/)
 - [AllDebrid](https://alldebrid.com/)
