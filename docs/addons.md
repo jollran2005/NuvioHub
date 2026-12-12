@@ -103,3 +103,9 @@ Partially or fully paid add-ons are marked 💵
 - [TMDB Discover+](https://tmdb-discover-plus.elfhosted.com/) - TMDB-powered catalog addon
 - [StremList](https://stremlist.com/) - Import your IMDb watchlists
 
+## Miscellaneous
+
+- [Statusio](https://statusio.elfhosted.com/configure) - Shows premium status & days remaining for debrid providers.
+- [ItsOut!](https://itsout.elfhosted.com/configure) - Subscribe to unreleased movies and get notified for releases.
+
+
