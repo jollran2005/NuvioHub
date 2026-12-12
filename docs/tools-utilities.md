@@ -68,6 +68,7 @@ A curated catalog of companion web apps, account management utilities, homescree
 - ⭐ **[NuvioBoost](https://github.com/Blorp-blorp/nuvio-boost)** - Optimization script for Android TV to boost github installation of Nuvio.
 - [AFTVnews Downloader](https://www.aftvnews.com/downloader/) - Downloader & install APKs directly on your Android TV using short codes.
 - [SendFilesToTV](https://sendfilestotv.app/) - Transfer files directly from PC or mobile to your TV.
+- [LocalSend](https://localsend.org/) / <a href="https://github.com/localsend/localsend" title="GitHub"><span class="icon-link icon-github"></span></a> - Transfer files directly from PC or mobile to your TV.
 
 ### Samsung Tizen
 
