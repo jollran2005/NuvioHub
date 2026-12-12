@@ -73,7 +73,7 @@ A curated catalog of companion web apps, account management utilities, homescree
 ### Samsung Tizen
 
 - ⭐ **[Apps2Samsung](https://apps2samsung.com/)** - Install apps from your computer or phone.
-- **[TV Installer for Nuvio](https://github.com/pratyush997/nuvio-smart-tv-installer)** - Install apps from your computer or phone.
+- [TV Installer for Nuvio](https://github.com/pratyush997/nuvio-smart-tv-installer) - Install apps from your computer or phone.
 
 ## Miscellaneous
 
