@@ -39,8 +39,9 @@ A curated catalog of companion web apps, account management utilities, homescree
 
 ### Catalogs & Collections
 
-- ⭐ **[Community collections](https://nuvio.tv/community-collections)** - Browse community-made collections
-- ⭐ **[Kaptain's Collection](https://kaptain.stream/)**
+- ⭐ **[NuvioCollections](https://nuviocollections.com/)** - Curated list of collections from the official community list and public repos, ranked by popularity
+- ⭐ **[Community collections](https://nuvio.tv/community-collections)** - Official list of community-made collections
+- [Kaptain's Collection](https://kaptain.stream/)
 - [Xperience](https://xperience-app.com/) / [Status](https://xperience-app.com/status) 💵
 - [Numax](https://numaxofficial.website/)
 - [BingeCat](https://binge-cat.vercel.app/) - AI-powered collections and recommendations.
