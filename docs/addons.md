@@ -16,7 +16,9 @@ Partially or fully paid add-ons are marked 💵
 ## Aggregators
 - ⭐ **[AIOStreams](https://docs.aiostreams.viren070.me/)** / [Instances](https://docs.aiostreams.viren070.me/getting-started/public-instances/#instances) / <a href="https://github.com/Viren070/AIOStreams" title="GitHub"><span class="icon-link icon-github"></span></a> - Multi-source aggregator to merge, filter, & format multiple scrapers into one add-on ⚡
 - ⭐ **[AIOMetadata](https://github.com/cedya77/aiometadata)** / [Instances](https://uptime.ibbylabs.dev/aiometadata) / <a href="https://github.com/cedya77/aiometadata" title="GitHub"><span class="icon-link icon-github"></span></a> - Multi-source metadata & catalogs add-on
+- ⭐ **[SportsHub](https://reelhumann-glitch.github.io/sportshub/)** / [Public Instance](https://sportshub-hosted-beta.sportshub-live.workers.dev/) / <a href="https://github.com/reelhumann-glitch/sportshub" title="GitHub"><span class="icon-link icon-github"></span></a> - Aggregator for multiple sports add-ons in one.
 - [Tamtaro's Complete Setup](https://github.com/Tam-Taro/SEL-Filtering-and-Sorting) - Complete SEL setup for AIOStreams
+
 
 ## P2P & Torrents
 - ⭐ **[AIOStreams](https://docs.aiostreams.viren070.me/)** / [Instances](https://docs.aiostreams.viren070.me/getting-started/public-instances/#instances) / <a href="https://github.com/Viren070/AIOStreams" title="GitHub"><span class="icon-link icon-github"></span></a> - Multi-Source Add-on Aggregator ⚡
@@ -44,6 +46,7 @@ Partially or fully paid add-ons are marked 💵
 ## Live Sports/TV
 ### Live Sports
 
+- ⭐ **[SportsHub](https://reelhumann-glitch.github.io/sportshub/)** / [Public Instance](https://sportshub-hosted-beta.sportshub-live.workers.dev/) / <a href="https://github.com/reelhumann-glitch/sportshub" title="GitHub"><span class="icon-link icon-github"></span></a> - Aggregator for multiple sports add-ons in one.
 - ⭐ **[NuvioSports](https://nuviosports.xyz/)**
 - [Sports Streams](https://sports.highfly.dev/configure)
 - [PenguPlay](https://pengu.uk/)
@@ -88,6 +91,7 @@ Partially or fully paid add-ons are marked 💵
 - [Pictorium](https://pictorium.elfhosted.com/) / <a href="https://github.com/Eful97/Pictorium" title="GitHub"><span class="icon-link icon-github"></span></a> - Custom posters
 - [Posters+](https://postersplus.slokker.cc/) / [2](https://postersplus.stremio.ru/) / [3](https://postersplus.elfhosted.com/) / <a href="https://github.com/UmbraProjects/PostersPlus" title="GitHub"><span class="icon-link icon-github"></span></a> - Custom posters
 - [ExtendedRatings](https://extendedratings.com/) / [Public Instance](https://xrdb.elfhosted.com/) - Custom posters
+- [EasyPosters](https://easyratingsdb.com/) - Custom posters
 - [TopPosters](https://top-posters.com/) - Custom posters
 - [RatingPosterDB](https://ratingposterdb.com/) - Custom posters 💵
 - [MyLists](https://mylistsaddon.com/catalogs) - Catalog addon with posters integration
