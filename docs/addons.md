@@ -103,6 +103,27 @@ Partially or fully paid add-ons are marked 💵
 - [TMDB Discover+](https://tmdb-discover-plus.elfhosted.com/) - TMDB-powered catalog addon
 - [StremList](https://stremlist.com/) - Import your IMDb watchlists
 
+
+## Non-English
+
+### Arabic
+
+- ⭐ **[Tarboosh](https://tarboosh.wixct.cc/)** - HTTP streams, metadata, catalogs & collections ⚡
+- ⭐ **[Aradeb](https://aradeb.518878.xyz/)** - Debrid streams, metadata & catalogs (3-month free trial, then one-time payment) ⚡⚡ 💵
+- [AKO Arabic](https://akotv.sweenyxq.me/) - HTTP streams (addon & plugin) & catalogs
+- [CNCVerse](https://cncverse.dpdns.org/) - HTTP streams & catalogs (select Arabic in Sources Library)
+- [Arabic Nuvio Plugin](https://github.com/SafaaSalam/Arabic-Nuvio) - HTTP streaming plugin with optional metadata & catalog plugin
+- [mo7AmMeD64's Nuvio Plugins](https://github.com/mo7AmMeD64/nuvio-plugins) - HTTP streaming plugin
+- [Armation](https://armation.vercel.app/configure) - Curated HTTP streams & catalogs
+- [ArabCinemeta](https://arabcinemeta.osamayousry.com/) - Metadata, catalogs & collections
+- [Ali's Arabic Collection](https://nuvio.tv/community-collections/ali-s-arabic-collection) - Arabic collection
+
+### Spanish
+
+- [LatinoBrid](https://latinobrid.stremx.net/configure) - Movies / TV-Shows ⚡⚡
+- [NuveHub](https://nuvehub.app/) - Movies / TV-Shows / Live TV ⚡ 💵
+- [AddonLatam](https://addonlatampagina.duckdns.org/) - Movies / TV-Shows / Live TV (donation required for Live TV) 💵
+
 ## Miscellaneous
 
 - [Statusio](https://statusio.elfhosted.com/configure) - Shows premium status & days remaining for debrid providers.
