@@ -36,7 +36,6 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 
 ## HTTP Streams
 
-- ⭐ **[AIOStreams](https://docs.aiostreams.viren070.me/)** / [Instances](https://docs.aiostreams.viren070.me/getting-started/public-instances/#instances) / <a href="https://github.com/Viren070/AIOStreams" title="GitHub"><span class="icon-link icon-github"></span></a> - Multi-Source Add-on Aggregator ⚡
 - ⭐ **[PenguPlay](https://pengu.uk/)** - Movies / TV-Shows / Anime / Live TV
 - [HD Plavio](https://hd.plavio.site/configure) - Movies / TV-Shows / Live TV
 - [1111477](https://st.111477.xyz/) - Movies / TV-Shows
