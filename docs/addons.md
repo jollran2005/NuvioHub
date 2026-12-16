@@ -111,8 +111,8 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 
 ### Arabic
 
-- ⭐ **[Tarboosh](https://tarboosh.wixct.cc/)** - HTTP streams, metadata, catalogs & collections ⚡
-- ⭐ **[Aradeb](https://aradeb.518878.xyz/)** - Debrid streams, metadata & catalogs (3-month free trial, then one-time payment) ⚡⚡ 💵
+- [Tarboosh](https://tarboosh.wixct.cc/) - HTTP streams, metadata, catalogs & collections ⚡
+- [Aradeb](https://aradeb.518878.xyz/) - Debrid streams, metadata & catalogs (3-month free trial, then one-time payment) ⚡⚡ 💵
 - [AKO Arabic](https://akotv.sweenyxq.me/) - HTTP streams (addon & plugin) & catalogs
 - [CNCVerse](https://cncverse.dpdns.org/) - HTTP streams & catalogs (select Arabic in Sources Library)
 - [Arabic Nuvio Plugin](https://github.com/SafaaSalam/Arabic-Nuvio) - HTTP streaming plugin with optional metadata & catalog plugin
