@@ -14,20 +14,24 @@ Partially or fully paid add-ons are marked 💵
 - ⭐ **[Nuvio Plugin Library](https://nuvio-plugin-library.vercel.app/)** - Community-driven plugin library
 
 ## Aggregators
-- ⭐ **[AIOStreams](https://docs.aiostreams.viren070.me/)** / [Instances](https://docs.aiostreams.viren070.me/getting-started/public-instances/#instances) / <a href="https://github.com/Viren070/AIOStreams" title="GitHub"><span class="icon-link icon-github"></span></a> - Multi-source aggregator to merge, filter, & format multiple scrapers into one add-on ⚡
+- ⭐ **[AIOStreams](https://docs.aiostreams.viren070.me/)** / [Instances](https://docs.aiostreams.viren070.me/getting-started/public-instances/#instances), [2](https://uptime.ibbylabs.dev/aiostreams) / <a href="https://github.com/Viren070/AIOStreams" title="GitHub"><span class="icon-link icon-github"></span></a> - Multi-source aggregator to merge, filter, & format multiple scrapers into one add-on ⚡
 - ⭐ **[AIOMetadata](https://github.com/cedya77/aiometadata)** / [Instances](https://uptime.ibbylabs.dev/aiometadata) / <a href="https://github.com/cedya77/aiometadata" title="GitHub"><span class="icon-link icon-github"></span></a> - Multi-source metadata & catalogs add-on
 - ⭐ **[SportsHub](https://reelhumann-glitch.github.io/sportshub/)** / [Public Instance](https://sportshub-hosted-beta.sportshub-live.workers.dev/) / <a href="https://github.com/reelhumann-glitch/sportshub" title="GitHub"><span class="icon-link icon-github"></span></a> - Aggregator for multiple sports add-ons in one.
 - [Tamtaro's Complete Setup](https://github.com/Tam-Taro/SEL-Filtering-and-Sorting) - Complete SEL setup for AIOStreams
 
 
-## P2P & Torrents
-- ⭐ **[AIOStreams](https://docs.aiostreams.viren070.me/)** / [Instances](https://docs.aiostreams.viren070.me/getting-started/public-instances/#instances) / <a href="https://github.com/Viren070/AIOStreams" title="GitHub"><span class="icon-link icon-github"></span></a> - Multi-Source Add-on Aggregator ⚡
-- [Torrentio](https://torrentio.strem.fun) - Torrent / Debrid ⚡
-- [Meteor](https://meteorfortheweebs.midnightignite.me/stremio/configure) - Torrent / Debrid ⚡
-- [Peerflix](https://config.peerflix.mov/) - Torrent / Debrid ⚡
+## P2P/Torrents & Debrid
+
+::: warning Torrenting exposes your IP address to your ISP
+Depending on your country's copyright laws, this can lead to fines or legal notices. In stricter regions, use a **Debrid service** or a **P2P-supported VPN**. [Read the full Torrenting Safety guide →](/guides/torrenting-safety.md)
+:::
+
+- ⭐ **[Meteor](https://meteorfortheweebs.midnightignite.me/stremio/configure)** - Torrent / Debrid ⚡
+- ⭐ **[Torrentio](https://torrentio.strem.fun)** - Torrent / Debrid ⚡
 - [Comet](https://comet.feels.legal/configure), [2](https://comet.stremio.ru/configure), [3](https://comet.forthewizards.uk/configure), [4](https://cometfortheweebs.midnightignite.me/configure), [5](https://comet.elfhosted.com/configure) / <a href="https://github.com/g0ldyy/comet" title="GitHub"><span class="icon-link icon-github"></span></a> - Torrent / Debrid / Usenet ⚡
-- [MediaFusion](https://mediafusionfortheweebs.midnightignite.me/app/configure), [2](https://mediafusion.forthewizards.uk/app/configure), [3](https://mediafusion.elfhosted.com/app/configure) / <a href="https://github.com/mhdzumair/MediaFusion" title="GitHub"><span class="icon-link icon-github"></span></a> - Torrent / Debrid / Live TV & Sports ⚡
-- [StremThru Torz](https://stremthru.13377001.xyz/stremio/torz/configure), [2](https://stremthrufortheweebs.midnightignite.me/stremio/torz/configure), [3](https://stremthru.fortheweak.cloud/stremio/torz/configure), [4](https://stremthru.elfhosted.com/stremio/torz/configure) - Torrent / Debrid ⚡
+- [MediaFusion](https://mediafusionfortheweebs.midnightignite.me/app/configure), [2](https://mediafusion.forthewizards.uk/app/configure), [3](https://mediafusion.elfhosted.com/app/configure) / <a href="https://github.com/mhdzumair/MediaFusion" title="GitHub"><span class="icon-link icon-github"></span></a> - Torrent / Debrid ⚡
+- [StremThru Torz](https://stremthru.13377001.xyz/stremio/torz/configure), [2](https://stremthrufortheweebs.midnightignite.me/stremio/torz/configure), [3](https://stremthru.fortheweak.cloud/stremio/torz/configure), [4](https://stremthru.elfhosted.com/stremio/torz/configure) / <a href="https://github.com/MunifTanjim/stremthru" title="GitHub"><span class="icon-link icon-github"></span></a> - Torrent / Debrid ⚡
+- [Peerflix](https://config.peerflix.mov/) - Torrent / Debrid ⚡
 - [TorrentsDB](https://torrentsdb.com/) - Torrent / Debrid ⚡
 
 ## HTTP Streams
@@ -64,7 +68,7 @@ Partially or fully paid add-ons are marked 💵
 ## Other Content Add-ons
 
 - [Lanio](https://github.com/Legume0704/lanio) - Stream media available on your LAN
-- [StremThru Store](https://stremthru.13377001.xyz/stremio/store/configure) - Stream from your debrid catalog ⚡⚡
+- [StremThru Store](https://stremthru.13377001.xyz/stremio/store/configure) / <a href="https://github.com/MunifTanjim/stremthru" title="GitHub"><span class="icon-link icon-github"></span></a> - Stream from your debrid catalog ⚡⚡
 - [YouStream](https://youstream.up.railway.app/configure) / <a href="https://github.com/deejay189393/YouStream" title="GitHub"><span class="icon-link icon-github"></span></a> - Stream movies and tv-shows available on YouTube
 
 ## Subtitle Addons
