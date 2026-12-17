@@ -127,6 +127,10 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 - [NuveHub](https://nuvehub.app/) - Movies / TV-Shows / Live TV ⚡ 💵
 - [AddonLatam](https://addonlatampagina.duckdns.org/) - Movies / TV-Shows / Live TV (donation required for Live TV) 💵
 
+### Brazilian
+
+- [GuiRepo TV & Esportes BR](https://guirepo-tv-addon.guirepo.workers.dev/manifest.json) - Live TV / Sports for Brazilian Portuguese content.
+
 ## Miscellaneous
 
 - [Statusio](https://statusio.elfhosted.com/configure) - Shows premium status & days remaining for debrid providers.
