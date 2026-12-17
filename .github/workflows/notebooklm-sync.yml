@@ -17,5 +17,6 @@ jobs:
       - name: Sync Markdown to NotebookLM
         uses: patrick-creates/notebooklm-github-sync@main
         with:
-          notebook_id: ${{ secrets.NOTEBOOK_ID }}
+          notebook-id: ${{ secrets.NOTEBOOK_ID }}
           cookies: ${{ secrets.NOTEBOOKLM_COOKIES }}
+          metadata: ${{ secrets.NOTEBOOKLM_METADATA }}
