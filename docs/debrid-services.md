@@ -26,3 +26,4 @@ Services marked 🔗 contain my personal referral links. This does not affect wh
 ## Usenet
 
 - [FMHY's Usenet Directory](https://fmhy.net/downloading#usenet) - Providers / Indexers / Guides
+- [UsenetAlmanac](https://usenetalmanac.com/) - Compare deals for providers & indexers
