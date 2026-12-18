@@ -11,7 +11,7 @@ Partially or fully paid add-ons are marked 💵
 
 # Add-ons & Plugins
 - ⭐ **[Stremio Addons](https://stremio-addons.net/)** - Community-driven addon catalog
-- ⭐ **[Nuvio Plugin Library](https://nuvio-plugin-library.vercel.app/)** - Community-driven plugin library
+- ⭐ **[Nuvio Plugin Library](https://nuvio-plugin-library.vercel.app/)** - Community-driven plugin library / [Install as plugin](/guides/install-plugins.md)
 
 ## Aggregators
 - ⭐ **[AIOStreams](https://docs.aiostreams.viren070.me/)** / [Instances](https://docs.aiostreams.viren070.me/getting-started/public-instances/#instances), [2](https://uptime.ibbylabs.dev/aiostreams) / <a href="https://github.com/Viren070/AIOStreams" title="GitHub"><span class="icon-link icon-github"></span></a> - Multi-source aggregator to merge, filter, & format multiple scrapers into one add-on ⚡
@@ -44,7 +44,7 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 - [webstreamr-masoko](https://mc.masoko.net/configure) - Movies / Series / Anime
 - [yastream](https://yastream.tamthai.de/configure) - Asian Drama / Movies / Series ⚡
 - [Fembox](https://fem-stremio.subwruqsfy.workers.dev/) - Movies / TV-Shows / [Requires FebBox Cookies](/guides/febbox-cookies.md)
-- [Eclipsia Plugin](https://eclipsia.dpdns.org/) - Movies / Series / [Install as plugin](/guides/install-plugins.md)
+- [Eclipsia](https://eclipsia.dpdns.org/) - Movies / Series / [Install as plugin](/guides/install-plugins.md)
 - [Internet Archive](https://archive-addon.onrender.com/) - Media from Internet Archive
 
 ## Live Sports/TV
