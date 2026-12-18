@@ -9,7 +9,7 @@ Add-ons marked⚡support debrid services. Add-ons marked⚡⚡require a debrid s
 Partially or fully paid add-ons are marked 💵
 :::
 
-# Add-ons & Plugins.
+# Add-ons & Plugins
 - ⭐ **[Stremio Addons](https://stremio-addons.net/)** - Community-driven addon catalog
 - ⭐ **[Nuvio Plugin Library](https://nuvio-plugin-library.vercel.app/)** - Community-driven plugin library
 
@@ -34,17 +34,17 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 - [Peerflix](https://config.peerflix.mov/) - Torrent / Debrid ⚡
 - [TorrentsDB](https://torrentsdb.com/) - Torrent / Debrid ⚡
 
-## HTTP Streams
+## HTTPS Streams
 
-- ⭐ **[PenguPlay](https://pengu.uk/)** - Movies / TV-Shows / Anime / Live TV
-- [HD Plavio](https://hd.plavio.site/configure) - Movies / TV-Shows / Live TV
-- [1111477](https://st.111477.xyz/) - Movies / TV-Shows
-- [CNCVerse Bridge](https://cncverse.dpdns.org/configure) - Plugin based addon. Movies / TV-Shows / Anime / Live TV
-- [HDHub](https://hdhub.thevolecitor.qzz.io/) - Movies / TV-Shows ⚡
-- [Showbox](https://showbox.codiv.dpdns.org/configure) - Movies / TV-Shows / [Requires FebBox Cookies](/guides/febbox-cookies.md)
-- [FebBox Addon](https://febbox-addon.onrender.com/) - Movies / TV-Shows / [Requires FebBox Cookies](/guides/febbox-cookies.md)
+- ⭐ **[PenguPlay](https://pengu.uk/)** - Movies / Series / Anime / Live TV
+- [HD Plavio](https://hd.plavio.site/configure) - Movies / Series / Live TV
+- [1111477](https://st.111477.xyz/) - Movies / Series
+- [CNCVerse Bridge](https://cncverse.dpdns.org/configure) / <a href="https://github.com/NivinCNC/CNCVerse-Bridge" title="GitHub"><span class="icon-link icon-github"></span></a> - Cloudstream extensions based addon. Movies / Series / Anime / Live TV
+- [HDHub](https://hdhub.thevolecitor.qzz.io/) - Movies / Series ⚡
+- [webstreamr-masoko](https://mc.masoko.net/configure) - Movies / Series / Anime
+- [yastream](https://yastream.tamthai.de/configure) - Asian Drama / Movies / Series ⚡
+- [Eclipsia Plugin](https://eclipsia.dpdns.org/) - Movies / Series (Paste manifest in Nuvio's Plugins Section)
 - [Internet Archive](https://archive-addon.onrender.com/) - Media from Internet Archive
-- [acuAnime](https://acuanime.pages.dev/configure) - Anime
 
 ## Live Sports/TV
 ### Live Sports
@@ -68,7 +68,7 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 
 - [Lanio](https://github.com/Legume0704/lanio) - Stream media available on your LAN
 - [StremThru Store](https://stremthru.13377001.xyz/stremio/store/configure) / <a href="https://github.com/MunifTanjim/stremthru" title="GitHub"><span class="icon-link icon-github"></span></a> - Stream from your debrid catalog ⚡⚡
-- [YouStream](https://youstream.up.railway.app/configure) / <a href="https://github.com/deejay189393/YouStream" title="GitHub"><span class="icon-link icon-github"></span></a> - Stream movies and tv-shows available on YouTube
+- [YouStream](https://youstream.up.railway.app/configure) / <a href="https://github.com/deejay189393/YouStream" title="GitHub"><span class="icon-link icon-github"></span></a> - Stream movies and series available on YouTube
 
 ## Subtitle Addons
 - [Subtitles: Extended](https://popcorn-notes.lsoares.workers.dev/) - Subtitle aggregator with extended trivia
@@ -111,21 +111,21 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 
 ### Arabic
 
-- [Tarboosh](https://tarboosh.wixct.cc/) - HTTP streams, metadata, catalogs & collections ⚡
+- [Tarboosh](https://tarboosh.wixct.cc/) - HTTPS streams, metadata, catalogs & collections ⚡
 - [Aradeb](https://aradeb.518878.xyz/) - Debrid streams, metadata & catalogs (3-month free trial, then one-time payment) ⚡⚡ 💵
-- [AKO Arabic](https://akotv.sweenyxq.me/) - HTTP streams (addon & plugin) & catalogs
-- [CNCVerse](https://cncverse.dpdns.org/) - HTTP streams & catalogs (select Arabic in Sources Library)
-- [Arabic Nuvio Plugin](https://github.com/SafaaSalam/Arabic-Nuvio) - HTTP streaming plugin with optional metadata & catalog plugin
-- [mo7AmMeD64's Nuvio Plugins](https://github.com/mo7AmMeD64/nuvio-plugins) - HTTP streaming plugin
-- [Armation](https://armation.vercel.app/configure) - Curated HTTP streams & catalogs
+- [AKO Arabic](https://akotv.sweenyxq.me/) - HTTPS streams (addon & plugin) & catalogs
+- [CNCVerse](https://cncverse.dpdns.org/) - HTTPS streams & catalogs (select Arabic in Sources Library)
+- [Arabic Nuvio Plugin](https://github.com/SafaaSalam/Arabic-Nuvio) - HTTPS streaming plugin with optional metadata & catalog plugin
+- [mo7AmMeD64's Nuvio Plugins](https://github.com/mo7AmMeD64/nuvio-plugins) - HTTPS streaming plugin
+- [Armation](https://armation.vercel.app/configure) - Curated HTTPS streams & catalogs
 - [ArabCinemeta](https://arabcinemeta.osamayousry.com/) - Metadata, catalogs & collections
 - [Ali's Arabic Collection](https://nuvio.tv/community-collections/ali-s-arabic-collection) - Arabic collection
 
 ### Spanish
 
-- [LatinoBrid](https://latinobrid.stremx.net/configure) - Movies / TV-Shows ⚡⚡
-- [NuveHub](https://nuvehub.app/) - Movies / TV-Shows / Live TV ⚡ 💵
-- [AddonLatam](https://addonlatampagina.duckdns.org/) - Movies / TV-Shows / Live TV (donation required for Live TV) 💵
+- [LatinoBrid](https://latinobrid.stremx.net/configure) - Movies / Series ⚡⚡
+- [NuveHub](https://nuvehub.app/) - Movies / Series / Live TV ⚡ 💵
+- [AddonLatam](https://addonlatampagina.duckdns.org/) - Movies / Series / Live TV (donation required for Live TV) 💵
 
 ### Brazilian
 
