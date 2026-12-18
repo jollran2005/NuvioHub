@@ -43,6 +43,7 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 - [HDHub](https://hdhub.thevolecitor.qzz.io/) - Movies / Series ⚡
 - [webstreamr-masoko](https://mc.masoko.net/configure) - Movies / Series / Anime
 - [yastream](https://yastream.tamthai.de/configure) - Asian Drama / Movies / Series ⚡
+- [Fembox](https://fem-stremio.subwruqsfy.workers.dev/) - Movies / TV-Shows / [Requires FebBox Cookies](/guides/febbox-cookies.md)
 - [Eclipsia Plugin](https://eclipsia.dpdns.org/) - Movies / Series (Paste manifest in Nuvio's Plugins Section)
 - [Internet Archive](https://archive-addon.onrender.com/) - Media from Internet Archive
 
