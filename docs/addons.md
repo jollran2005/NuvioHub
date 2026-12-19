@@ -44,7 +44,7 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 - [1111477](https://st.111477.xyz/) - Movies / Series
 - [CNCVerse Bridge](https://cncverse.dpdns.org/configure) / <a href="https://github.com/NivinCNC/CNCVerse-Bridge" title="GitHub"><span class="icon-link icon-github"></span></a> - Cloudstream extensions based addon. Movies / Series / Anime / Live TV
 - [HDHub](https://hdhub.thevolecitor.qzz.io/) - Movies / Series ⚡
-- [webstreamr-masoko](https://mc.masoko.net/configure) - Movies / Series / Anime
+- [webstreamr-masoko](https://mc.masoko.net/configure) / <a href="https://github.com/hjelev/webstreamr" title="GitHub"><span class="icon-link icon-github"></span></a> - Movies / Series / Anime
 - [yastream](https://yastream.tamthai.de/configure) - Asian Drama / Movies / Series ⚡
 - [Fembox](https://fem-stremio.subwruqsfy.workers.dev/) - Movies / TV-Shows / [Requires FebBox Cookies](/guides/febbox-cookies.md)
 - [Eclipsia](https://eclipsia.dpdns.org/) - Movies / Series / [Install as plugin](/guides/install-plugins.md)
