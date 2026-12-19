@@ -3,10 +3,14 @@ title: Add-ons & Plugins
 description: Master catalog of community scrapers, debrid resolvers, metadata providers, and streaming addons.
 ---
 
-::: tip Debrid dependancy
-Add-ons marked⚡support debrid services. Add-ons marked⚡⚡require a debrid service.
+::: tip Emoji notation
+⚡- Supports debrid services
 
-Partially or fully paid add-ons are marked 💵
+⚡⚡- Requires a debrid service
+
+🗄️ - Self hosting is recommended
+
+💵 - Partially or fully paid add-ons
 :::
 
 # Add-ons & Plugins
@@ -15,8 +19,7 @@ Partially or fully paid add-ons are marked 💵
 
 ## Aggregators
 - ⭐ **[AIOStreams](https://docs.aiostreams.viren070.me/)** / [Instances](https://docs.aiostreams.viren070.me/getting-started/public-instances/#instances), [2](https://uptime.ibbylabs.dev/aiostreams) / <a href="https://github.com/Viren070/AIOStreams" title="GitHub"><span class="icon-link icon-github"></span></a> - Multi-source aggregator to merge, filter, & format multiple scrapers into one add-on ⚡
-- ⭐ **[AIOMetadata](https://github.com/cedya77/aiometadata)** / [Instances](https://uptime.ibbylabs.dev/aiometadata) / <a href="https://github.com/cedya77/aiometadata" title="GitHub"><span class="icon-link icon-github"></span></a> - Multi-source metadata & catalogs add-on
-- ⭐ **[SportsHub](https://reelhumann-glitch.github.io/sportshub/)** / [Public Instance](https://sportshub-hosted-beta.sportshub-live.workers.dev/) / <a href="https://github.com/reelhumann-glitch/sportshub" title="GitHub"><span class="icon-link icon-github"></span></a> - Aggregator for multiple sports add-ons in one.
+- ⭐ **[SportsHub](https://reelhumann-glitch.github.io/sportshub/)** / [Public Instance](https://sportshub-hosted-beta.sportshub-live.workers.dev/) / <a href="https://github.com/reelhumann-glitch/sportshub" title="GitHub"><span class="icon-link icon-github"></span></a> - Aggregator for multiple sports add-ons in one. 🗄️
 - [Tamtaro's Complete Setup](https://github.com/Tam-Taro/SEL-Filtering-and-Sorting) - Complete SEL setup for AIOStreams
 
 
@@ -45,12 +48,12 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 - [yastream](https://yastream.tamthai.de/configure) - Asian Drama / Movies / Series ⚡
 - [Fembox](https://fem-stremio.subwruqsfy.workers.dev/) - Movies / TV-Shows / [Requires FebBox Cookies](/guides/febbox-cookies.md)
 - [Eclipsia](https://eclipsia.dpdns.org/) - Movies / Series / [Install as plugin](/guides/install-plugins.md)
+- [PencariMovie](https://github.com/aiskendi/pencarimovie-server) / [Public instance](https://stream1.pencarimovie.com/configure) - Telegram based addon. Movies / Series / Anime 🗄️
 - [Internet Archive](https://archive-addon.onrender.com/) - Media from Internet Archive
 
 ## Live Sports/TV
 ### Live Sports
 
-- ⭐ **[SportsHub](https://reelhumann-glitch.github.io/sportshub/)** / [Public Instance](https://sportshub-hosted-beta.sportshub-live.workers.dev/) / <a href="https://github.com/reelhumann-glitch/sportshub" title="GitHub"><span class="icon-link icon-github"></span></a> - Aggregator for multiple sports add-ons in one.
 - ⭐ **[NuvioSports](https://nuviosports.xyz/)**
 - [Sports Streams](https://sports.highfly.dev/configure)
 - [PenguPlay](https://pengu.uk/)
