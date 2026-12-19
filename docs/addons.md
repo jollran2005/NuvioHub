@@ -8,7 +8,7 @@ description: Master catalog of community scrapers, debrid resolvers, metadata pr
 
 ⚡⚡- Requires a debrid service
 
-🗄️ - Self hosting is recommended
+🗄️ - Self hosting is recommended or required
 
 💵 - Partially or fully paid add-ons
 :::
@@ -73,6 +73,7 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 - [Lanio](https://github.com/Legume0704/lanio) - Stream media available on your LAN
 - [StremThru Store](https://stremthru.13377001.xyz/stremio/store/configure) / <a href="https://github.com/MunifTanjim/stremthru" title="GitHub"><span class="icon-link icon-github"></span></a> - Stream from your debrid catalog ⚡⚡
 - [YouStream](https://youstream.up.railway.app/configure) / <a href="https://github.com/deejay189393/YouStream" title="GitHub"><span class="icon-link icon-github"></span></a> - Stream movies and series available on YouTube
+- [Telegram-Stremio](https://weebzone.github.io/Telegram-Stremio/) / <a href="https://github.com/weebzone/Telegram-Stremio" title="GitHub"><span class="icon-link icon-github"></span></a> - Stream movies and series from your own Telegram channels. 🗄️
 
 ## Subtitle Addons
 - [Subtitles: Extended](https://popcorn-notes.lsoares.workers.dev/) - Subtitle aggregator with extended trivia
