@@ -35,7 +35,7 @@ description: Primary media aggregation and streaming clients.
 
 ### Desktop (Windows, macOS, Linux)
 
-- ⭐ **[Nuvio HTPC](https://github.com/UmbraProjects/NuvioDesktop)** - Built-in IPTV, smart light integration, custom MPV shaders, and OLED auto-dimming. <span class="icon-link icon-windows" title="Windows"></span> <span class="icon-link icon-apple" title="macOS"></span>
+- ⭐ **[Nuvio HTPC](https://github.com/UmbraProjects/NuvioDesktop)** - Built-in IPTV, smart light integration, custom MPV shaders, and OLED auto-dimming. <span class="icon-link icon-windows" title="Windows"></span>
 - ⭐ **[Nuvio HTPC - Linux](https://github.com/iamSlokker/NuvioDesktop-Linux)** - Fork of Nuvio HTPC for Linux <span class="icon-link icon-linux" title="Linux"></span>
 - [NuvioCodeineXO Desktop](https://github.com/codeineXO/NuvioCodeineXO) - Anime4K upscaling shaders, 60 FPS motion interpolation, anime filler detection, and customizable subtitle styling. <span class="icon-link icon-windows" title="Windows"></span>
 
