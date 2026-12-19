@@ -99,6 +99,11 @@
     mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/github.svg');
 }
 
+.icon-gitlab {
+    -webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/gitlab.svg');
+    mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/gitlab.svg');
+}
+
 .icon-discord {
     -webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/discord.svg');
     mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/discord.svg');

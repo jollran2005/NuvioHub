@@ -12,6 +12,7 @@ description: Primary media aggregation and streaming clients.
 - [Wuplay](https://github.com/wuplayapp/wuplay-releases) / [Downloads](https://github.com/wuplayapp/wuplay-releases) - Privacy-focused streaming app for Android TV with add-on support.
 - [AIOStreams App](https://aiostreams.org/) / <a href="https://github.com/Viren070/AIOStreams" title="GitHub"><span class="icon-link icon-github"></span></a> - Stream directly from your AIOStreams instance.
 - [Odin](https://odinapp.dev/) / <a href="https://discord.gg/odinapp" title="Discord"><span class="icon-link icon-discord"></span></a> - Streaming app for iOS and tvOS
+- [VyseTV](https://vysetv.cc/) / [Downloads](https://vysetv.cc/#download) / <a href="https://github.com/NuvioMedia" title="GitLab"><span class="icon-link icon-gitlab"></span></a> - App with built-in movies, shows, anime, live TV, music, manga and audiobooks.
 
 ## Nuvio Forks
 
