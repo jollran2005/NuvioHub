@@ -19,7 +19,7 @@ description: Master catalog of community scrapers, debrid resolvers, metadata pr
 
 ## Aggregators
 - ⭐ **[AIOStreams](https://docs.aiostreams.viren070.me/)** / [Instances](https://docs.aiostreams.viren070.me/getting-started/public-instances/#instances), [2](https://uptime.ibbylabs.dev/aiostreams) / <a href="https://github.com/Viren070/AIOStreams" title="GitHub"><span class="icon-link icon-github"></span></a> - Multi-source aggregator to merge, filter, & format multiple scrapers into one add-on ⚡
-- ⭐ **[SportsHub](https://reelhumann-glitch.github.io/sportshub/)** / [Public Instance](https://sportshub-hosted-beta.sportshub-live.workers.dev/) / <a href="https://github.com/reelhumann-glitch/sportshub" title="GitHub"><span class="icon-link icon-github"></span></a> - Aggregator for multiple sports add-ons in one. 🗄️
+- ⭐ **[SportsHub](https://reelhumann-glitch.github.io/sportshub/)** / [Public Instance](https://sportshub-hosted-beta.sportshub-live.workers.dev/) / <a href="https://github.com/reelhumann-glitch/sportshub" title="GitHub"><span class="icon-link icon-github"></span></a> - Aggregator to merger multiple sports add-ons in one 🗄️
 - [Tamtaro's Complete Setup](https://github.com/Tam-Taro/SEL-Filtering-and-Sorting) - Complete SEL setup for AIOStreams
 
 
@@ -29,27 +29,27 @@ description: Master catalog of community scrapers, debrid resolvers, metadata pr
 Depending on your country's copyright laws, this can lead to fines or legal notices. In stricter regions, use a **Debrid service** or a **P2P-supported VPN**. [Read the full Torrenting Safety guide →](/guides/torrenting-safety.md)
 :::
 
-- ⭐ **[Meteor](https://meteorfortheweebs.midnightignite.me/stremio/configure)** - Torrent / Debrid ⚡
-- ⭐ **[Torrentio](https://torrentio.strem.fun)** - Torrent / Debrid ⚡
-- [Comet](https://comet.feels.legal/configure), [2](https://comet.stremio.ru/configure), [3](https://comet.forthewizards.uk/configure), [4](https://cometfortheweebs.midnightignite.me/configure), [5](https://comet.elfhosted.com/configure) / <a href="https://github.com/g0ldyy/comet" title="GitHub"><span class="icon-link icon-github"></span></a> - Torrent / Debrid / Usenet ⚡
-- [StremThru Torz](https://stremthru.13377001.xyz/stremio/torz/configure), [2](https://stremthrufortheweebs.midnightignite.me/stremio/torz/configure), [3](https://stremthru.fortheweak.cloud/stremio/torz/configure), [4](https://stremthru.elfhosted.com/stremio/torz/configure) / <a href="https://github.com/MunifTanjim/stremthru" title="GitHub"><span class="icon-link icon-github"></span></a> - Torrent / Debrid ⚡
-- [MediaFusion](https://mediafusionfortheweebs.midnightignite.me/app/configure), [2](https://mediafusion.forthewizards.uk/app/configure), [3](https://mediafusion.elfhosted.com/app/configure) / <a href="https://github.com/mhdzumair/MediaFusion" title="GitHub"><span class="icon-link icon-github"></span></a> - Torrent / Debrid ⚡
-- [Peerflix](https://config.peerflix.mov/) - Torrent / Debrid ⚡
-- [TorrentsDB](https://torrentsdb.com/) - Torrent / Debrid ⚡
+- ⭐ **[Meteor](https://meteorfortheweebs.midnightignite.me/stremio/configure)**⚡
+- ⭐ **[Torrentio](https://torrentio.strem.fun)**⚡
+- [Comet](https://comet.feels.legal/configure), [2](https://comet.stremio.ru/configure), [3](https://comet.forthewizards.uk/configure), [4](https://cometfortheweebs.midnightignite.me/configure), [5](https://comet.elfhosted.com/configure) / <a href="https://github.com/g0ldyy/comet" title="GitHub"><span class="icon-link icon-github"></span></a>⚡
+- [StremThru Torz](https://stremthru.13377001.xyz/stremio/torz/configure), [2](https://stremthrufortheweebs.midnightignite.me/stremio/torz/configure), [3](https://stremthru.fortheweak.cloud/stremio/torz/configure), [4](https://stremthru.elfhosted.com/stremio/torz/configure) / <a href="https://github.com/MunifTanjim/stremthru" title="GitHub"><span class="icon-link icon-github"></span></a>⚡
+- [MediaFusion](https://mediafusionfortheweebs.midnightignite.me/app/configure), [2](https://mediafusion.forthewizards.uk/app/configure), [3](https://mediafusion.elfhosted.com/app/configure) / <a href="https://github.com/mhdzumair/MediaFusion" title="GitHub"><span class="icon-link icon-github"></span></a>⚡
+- [Peerflix](https://config.peerflix.mov/)⚡
+- [TorrentsDB](https://torrentsdb.com/)⚡
 
 ## HTTPS Streams
 
-- ⭐ **[PenguPlay](https://pengu.uk/)** - Movies / Series / Anime / Live TV
-- [HD Plavio](https://hd.plavio.site/configure) - Movies / Series / Live TV
-- [1111477](https://st.111477.xyz/) - Movies / Series
-- [CNCVerse Bridge](https://cncverse.dpdns.org/configure) / <a href="https://github.com/NivinCNC/CNCVerse-Bridge" title="GitHub"><span class="icon-link icon-github"></span></a> - Cloudstream extensions based addon. Movies / Series / Anime / Live TV
-- [HDHub](https://hdhub.thevolecitor.qzz.io/) - Movies / Series ⚡
-- [webstreamr-masoko](https://mc.masoko.net/configure) / <a href="https://github.com/hjelev/webstreamr" title="GitHub"><span class="icon-link icon-github"></span></a> - Movies / Series / Anime
-- [yastream](https://yastream.tamthai.de/configure) - Asian Drama / Movies / Series ⚡
-- [Fembox](https://fem-stremio.subwruqsfy.workers.dev/) - Movies / TV-Shows / [Requires FebBox Cookies](/guides/febbox-cookies.md)
-- [Eclipsia](https://eclipsia.dpdns.org/) - Movies / Series / [Install as plugin](/guides/install-plugins.md)
-- [PencariMovie](https://github.com/aiskendi/pencarimovie-server) / [Public instance](https://stream1.pencarimovie.com/configure) - Telegram based addon. Movies / Series / Anime 🗄️
-- [Internet Archive](https://archive-addon.onrender.com/) - Media from Internet Archive
+- ⭐ **[PenguPlay](https://pengu.uk/)**
+- [HD Plavio](https://hd.plavio.site/configure)
+- [1111477](https://st.111477.xyz/)
+- [CNCVerse Bridge](https://cncverse.dpdns.org/configure) / <a href="https://github.com/NivinCNC/CNCVerse-Bridge" title="GitHub"><span class="icon-link icon-github"></span></a> - Cloudstream extensions based
+- [HDHub](https://hdhub.thevolecitor.qzz.io/)⚡
+- [webstreamr-masoko](https://mc.masoko.net/configure) / <a href="https://github.com/hjelev/webstreamr" title="GitHub"><span class="icon-link icon-github"></span></a>
+- [yastream](https://yastream.tamthai.de/configure) - Asian drama focused⚡
+- [Fembox](https://fem-stremio.subwruqsfy.workers.dev/) - [Requires FebBox Cookies](/guides/febbox-cookies.md)
+- [Eclipsia](https://eclipsia.dpdns.org/) - [Install as plugin](/guides/install-plugins.md)
+- [PencariMovie](https://github.com/aiskendi/pencarimovie-server) / [Public instance](https://stream1.pencarimovie.com/configure) - Telegram based 🗄️
+- [izlelan Anime](https://anime.izlelan.com/) - Anime focused / [Install as plugin](/guides/install-plugins.md)
 
 ## Live Sports/TV
 ### Live Sports
@@ -70,6 +70,7 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 
 ## Other Content Add-ons
 
+- [Internet Archive](https://archive-addon.onrender.com/) - Media from Internet Archive
 - [Lanio](https://github.com/Legume0704/lanio) - Stream media available on your LAN
 - [StremThru Store](https://stremthru.13377001.xyz/stremio/store/configure) / <a href="https://github.com/MunifTanjim/stremthru" title="GitHub"><span class="icon-link icon-github"></span></a> - Stream from your debrid catalog ⚡⚡
 - [YouStream](https://youstream.up.railway.app/configure) / <a href="https://github.com/deejay189393/YouStream" title="GitHub"><span class="icon-link icon-github"></span></a> - Stream movies and series available on YouTube
@@ -110,6 +111,7 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 - [Reciperr](https://reciperr.app/) - Lists that learn from your ratings
 - [TMDB Discover+](https://tmdb-discover-plus.elfhosted.com/) - TMDB-powered catalog addon
 - [StremList](https://stremlist.com/) - Import your IMDb watchlists
+- [izlelan Catalog](https://anime.izlelan.com/) - AniList Catalog Addon
 
 
 ## Non-English
