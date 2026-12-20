@@ -140,6 +140,7 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 
 ## Miscellaneous
 
+- [AniSync](https://anisync.moe/) / <a href="https://github.com/atharvkharbade/anisync-addon" title="GitHub"><span class="icon-link icon-github"></span></a> - Connect multiple Anime trackers in one add-on
 - [Statusio](https://statusio.elfhosted.com/configure) - Shows premium status & days remaining for debrid providers.
 - [ItsOut!](https://itsout.elfhosted.com/configure) - Subscribe to unreleased movies and get notified for releases.
 
