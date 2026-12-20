@@ -34,11 +34,12 @@ description: Primary media aggregation and streaming clients.
 - [Nuvio TV Launcher](https://github.com/Br0ck25/NuvioTVLauncher) - Integrates Nuvio with an Android TV launcher replacement and Live TV support.
 - [NuvioTV-Lite](https://github.com/hackerslash/NuvioTV-Lite) - Performance-focused fork tuned for low ram boxes: smaller APK, capped playback buffers, in-app OTA updates.
 
-### Desktop (Windows, macOS, Linux)
+### Desktop
 
 - ⭐ **[Nuvio HTPC](https://github.com/UmbraProjects/NuvioDesktop)** - Built-in IPTV, smart light integration, custom MPV shaders, and OLED auto-dimming. <span class="icon-link icon-windows" title="Windows"></span>
-- ⭐ **[Nuvio HTPC - Linux](https://github.com/iamSlokker/NuvioDesktop-Linux)** - Fork of Nuvio HTPC for Linux <span class="icon-link icon-linux" title="Linux"></span>
-- [NuvioCodeineXO Desktop](https://github.com/codeineXO/NuvioCodeineXO) - Anime4K upscaling shaders, 60 FPS motion interpolation, anime filler detection, and customizable subtitle styling. <span class="icon-link icon-windows" title="Windows"></span>
+- ⭐ **[Nuvio HTPC Linux](https://github.com/iamSlokker/NuvioDesktop-Linux)** - Fork of Nuvio HTPC for Linux <span class="icon-link icon-linux" title="Linux"></span>
+- [NuvioCodeineXO Desktop](https://github.com/codeineXO/NuvioCodeineXO) - Anime focused fork with 4K upscaling, filler detection, and customizable subtitle styling. <span class="icon-link icon-windows" title="Windows"></span>
+- [Nuvio Astra](https://github.com/ScottGzin/NuvioAstra) - Fork rewritten in Rust + Tauri to be light and fast <span class="icon-link icon-windows" title="Windows"></span>
 
 ### Smart TV (Tizen, webOS, Roku)
 
