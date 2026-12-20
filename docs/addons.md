@@ -110,6 +110,7 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 - [MyLists](https://mylistsaddon.com/catalogs) - Personal list catalog addon
 - [Reciperr](https://reciperr.app/) - Lists that learn from your ratings
 - [TMDB Discover+](https://tmdb-discover-plus.elfhosted.com/) - TMDB-powered catalog addon
+- [ReelFern](https://reelfern.me/) / <a href="https://github.com/RahulRex0/reelfern" title="GitHub"><span class="icon-link icon-github"></span></a> - Personalized catalogs from your IMDb ratings
 - [StremList](https://stremlist.com/) - Import your IMDb watchlists
 - [AniSync](https://anisync.moe/) / <a href="https://github.com/atharvkharbade/anisync-addon" title="GitHub"><span class="icon-link icon-github"></span></a> - Catalogs from multiple anime trackers in one
 - [izlelan Catalog](https://anime.izlelan.com/) - AniList Catalog Addon
