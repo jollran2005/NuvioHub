@@ -111,6 +111,7 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 - [Reciperr](https://reciperr.app/) - Lists that learn from your ratings
 - [TMDB Discover+](https://tmdb-discover-plus.elfhosted.com/) - TMDB-powered catalog addon
 - [StremList](https://stremlist.com/) - Import your IMDb watchlists
+- [AniSync](https://anisync.moe/) / <a href="https://github.com/atharvkharbade/anisync-addon" title="GitHub"><span class="icon-link icon-github"></span></a> - Catalogs from multiple anime trackers in one
 - [izlelan Catalog](https://anime.izlelan.com/) - AniList Catalog Addon
 
 
@@ -140,7 +141,7 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 
 ## Miscellaneous
 
-- [AniSync](https://anisync.moe/) / <a href="https://github.com/atharvkharbade/anisync-addon" title="GitHub"><span class="icon-link icon-github"></span></a> - Connect multiple Anime trackers in one add-on
+- [AniSync](https://anisync.moe/) / <a href="https://github.com/atharvkharbade/anisync-addon" title="GitHub"><span class="icon-link icon-github"></span></a> - Connect multiple anime trackers in one add-on
 - [Statusio](https://statusio.elfhosted.com/configure) - Shows premium status & days remaining for debrid providers.
 - [ItsOut!](https://itsout.elfhosted.com/configure) - Subscribe to unreleased movies and get notified for releases.
 
