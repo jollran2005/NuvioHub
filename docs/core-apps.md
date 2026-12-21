@@ -19,7 +19,7 @@ description: Primary media aggregation and streaming clients.
 ### Mobile
 
 - ⭐ **[Nuvio Enhanced](https://github.com/luqmanfadlli/NuvioMobile-Enhanced)** - Adds Live TV, trailer autoplay, custom fonts, seek previews, and AniList/WeTrakr sync. <span class="icon-link icon-android" title="Android"></span> <span class="icon-link icon-apple" title="iOS"></span>
-- [Nuvio + IPTV Mobile](https://github.com/homelessbrian/NuvioPlusIPTV-Mobile) - Integrates IPTV, a Sports hub with automatic channel matching, catch-up, recordings, and provider VOD. <span class="icon-link icon-android" title="Android"></span>
+- ⭐ **[Nuvio + IPTV Mobile](https://github.com/homelessbrian/NuvioPlusIPTV-Mobile) / [iOS](https://github.com/CoreyHayward/NuvioPlusIPTV-IOS)** - Integrates IPTV, a Sports hub with automatic channel matching, catch-up, recordings, and provider VOD. <span class="icon-link icon-android" title="Android"></span> <span class="icon-link icon-apple" title="iOS"></span>
 - [Nuvio One](https://github.com/zoga2o3-ops/NuvioM-IPTV-1T) - Integrates Nuvio, IPTV and YouTube into one app. <span class="icon-link icon-android" title="Android"></span>
 - [Nuvio Pro](https://github.com/albertovinaroz/NuvioPro) - Fork of Nuvio Enhanced for iOS <span class="icon-link icon-apple" title="iOS"></span>
 - [Nuvio Reshaped](https://github.com/DavidVamaiotu/NuvioMobile-Reshaped) - Volume boost, seek previews and buffering, pill navigation, and Live TV. <span class="icon-link icon-android" title="Android"></span>
@@ -36,8 +36,7 @@ description: Primary media aggregation and streaming clients.
 
 ### Desktop
 
-- ⭐ **[Nuvio HTPC](https://github.com/UmbraProjects/NuvioDesktop)** - Built-in IPTV, smart light integration, custom MPV shaders, and OLED auto-dimming. <span class="icon-link icon-windows" title="Windows"></span>
-- ⭐ **[Nuvio HTPC Linux](https://github.com/iamSlokker/NuvioDesktop-Linux)** - Fork of Nuvio HTPC for Linux <span class="icon-link icon-linux" title="Linux"></span>
+- ⭐ **[Nuvio HTPC](https://github.com/UmbraProjects/NuvioDesktop) / [Linux](https://github.com/iamSlokker/NuvioDesktop-Linux)** - Built-in IPTV, smart light integration, custom MPV shaders, and OLED auto-dimming. <span class="icon-link icon-windows" title="Windows"></span>
 - [NuvioCodeineXO Desktop](https://github.com/codeineXO/NuvioCodeineXO) - Anime focused fork with 4K upscaling, filler detection, and customizable subtitle styling. <span class="icon-link icon-windows" title="Windows"></span>
 - [Nuvio Astra](https://github.com/ScottGzin/NuvioAstra) - Fork rewritten in Rust + Tauri to be light and fast <span class="icon-link icon-windows" title="Windows"></span>
 
