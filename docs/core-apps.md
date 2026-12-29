@@ -49,7 +49,8 @@ description: Primary media aggregation and streaming clients.
 - ⭐ **[Nuvio TV for tvOS](https://github.com/bobsupra/NuvioTVOS)** - tvOS client with Siri Remote gestures, subtitle autosync, and AetherEngine/MPVKit playback.
 
 ### Web Clients
-- ⭐ **[NuvioWeb](https://nuvio.alphasquare.my.id/)** / <a href="https://github.com/alphasquare404/NuvioWeb" title="GitHub"><span class="icon-link icon-github"></span></a>
-- ⭐ **[Nuvio Web by Lucaboox](https://lucaboox.github.io/nuvio-web/)**
+- ⭐ **[Nuvio Web](https://web.nuvio.tv/)** - Official Nuvio Web preview
+- [Nuvio Web by alphasquare](https://nuvio.alphasquare.my.id/) / <a href="https://github.com/alphasquare404/NuvioWeb" title="GitHub"><span class="icon-link icon-github"></span></a>
+- [Nuvio Web by Lucaboox](https://lucaboox.github.io/nuvio-web/)
 - [NuvioStreamX](https://www.nuviostreamx.com/)
 - [TikTak TV](https://www.tiktaktv.me/) / <a href="https://github.com/zachgus33/Tik-TakTV" title="GitHub"><span class="icon-link icon-github"></span></a>

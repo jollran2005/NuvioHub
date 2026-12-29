@@ -109,6 +109,11 @@
     mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/discord.svg');
 }
 
+.icon-kofi {
+    -webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/kofi.svg');
+    mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/kofi.svg');
+}
+
 .icon-android {
     -webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/android.svg');
     mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/android.svg');
