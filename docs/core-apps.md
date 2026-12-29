@@ -32,6 +32,7 @@ description: Primary media aggregation and streaming clients.
 - ⭐ **[Nuvio Native Legacy](https://github.com/iqui27/nuvio-native-legacy)** - 60 fps UI performance on low-RAM hardware for Android TV, webOS, & Tizen.
 - [Notflix](https://github.com/DaoeZ/notflix) - Netflix-style interface for Android TV.
 - [Nuvio TV Launcher](https://github.com/Br0ck25/NuvioTVLauncher) - Integrates Nuvio with an Android TV launcher replacement and Live TV support.
+- [Nuviofy](https://github.com/jyan1992/nuviofy) - Native C rewrite with Live TV guide, seek previews, and a floating mini player.
 - [NuvioTV-Lite](https://github.com/hackerslash/NuvioTV-Lite) - Performance-focused fork tuned for low ram boxes: smaller APK, capped playback buffers, in-app OTA updates.
 
 ### Desktop
