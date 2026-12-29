@@ -36,6 +36,7 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 - [MediaFusion](https://mediafusionfortheweebs.midnightignite.me/app/configure), [2](https://mediafusion.forthewizards.uk/app/configure), [3](https://mediafusion.elfhosted.com/app/configure) / <a href="https://github.com/mhdzumair/MediaFusion" title="GitHub"><span class="icon-link icon-github"></span></a>⚡
 - [Peerflix](https://config.peerflix.mov/)⚡
 - [TorrentsDB](https://torrentsdb.com/)⚡
+- [Cauldron](https://cauldron.forthewizards.uk/)⚡
 
 ## HTTPS Streams
 
