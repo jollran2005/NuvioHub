@@ -21,7 +21,6 @@ Services marked 🔗 contain my personal referral links. This does not affect wh
 - [put.io](https://put.io/)
 - [Debrid-Link](https://debrid-link.com/)
 - [Mega-Debrid](https://www.mega-debrid.net/en/)
-- [LiveDebrid](https://livedebrid.com/) - Live video
 
 ## Usenet
 
