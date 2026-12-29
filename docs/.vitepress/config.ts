@@ -47,7 +47,7 @@ export default defineConfig({
     sidebar: [
       {
         items: [
-          { text: '💡 Contribute', link: '/contributing' }
+          { text: '💡 Contribute', link: '/contribute' }
         ]
       },
       {
