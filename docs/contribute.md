@@ -7,6 +7,11 @@ description: How to suggest resources, report issues, and get involved with the 
 
 NuvioHub is a community-maintained megathread. It stays up to date because people like you suggest new tools, flag broken links, and share knowledge. There are three easy ways to get involved:
 
+::: tip When suggesting a resource
+- **Be neutral.** No promotional language.
+- **Link to the source.** Preferably official GitHub repo or homepage. 
+- **Check for duplicates.** Search the site before suggesting a resource that's already featured.
+:::
 
 ## Join the Discord
 
@@ -31,11 +36,5 @@ Post on the subreddit or reach out via modmail.
 
 **[Open an issue on GitHub →](https://github.com/jollran2005/NuvioHub/issues/new/choose)**
 
----
-
-## Guidelines
-
-- **Be neutral.** Descriptions should be factual and brief — no promotional language.
-- **Link to the source.** Prefer official GitHub repos or homepages over third-party mirrors.
-- **Check for duplicates.** Search the site and open issues before submitting something that may already be listed.
-- **Flag removals too.** If a listed resource goes offline or becomes abandoned, let us know via any of the channels above.
+## Support the Developer
+[![Support NuvioHub](https://shieldcn.dev/badge/Support-NuvioHub-72A5F2.svg?size=default&logo=kofi)](https://ko-fi.com/jollran)
