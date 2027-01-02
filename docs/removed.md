@@ -32,4 +32,4 @@ If you have stumbled upon this page, these resources have been removed from the 
  <span class="icon-link icon-android" title="Android"></span> <span class="icon-link icon-apple" title="iOS"></span> <span class="icon-link icon-windows" title="Windows"> </span> <span class="icon-link icon-apple" title="macOS"></span> <span class="icon-link icon-linux" title="Linux"></span> <span class="icon-link icon-tv" title="TV"></span>
 
  # Debrid
- - [LiveDebrid](https://livedebrid.com/) - Live video
+ - [LiveDebrid](https://livedebrid.com/) - Live video.
