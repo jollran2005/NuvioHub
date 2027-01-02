@@ -39,6 +39,15 @@ export default defineConfig({
   cleanUrls: true,
   lastUpdated: true,
 
+  // Generate sitemap.xml at build time so search engines and AI crawlers
+  // can discover every page. lastUpdated provides the <lastmod> dates.
+  sitemap: {
+    hostname: 'https://nuviohub.pages.dev',
+    transformItems: (items) =>
+      // Keep the archive of removed/unrecommended resources out of the sitemap
+      items.filter((item) => item.url.replace(/^\//, '') !== 'removed')
+  },
+
   themeConfig: {
     logo: '⚡',
     siteTitle: 'NuvioHub',
