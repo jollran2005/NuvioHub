@@ -55,7 +55,7 @@ Depending on your country's copyright laws, this can lead to fines or legal noti
 ## Live Sports/TV
 ### Live Sports
 
-- ⭐ **[NuvioSports](https://nuviosports.xyz/)**
+- ⭐ **[Nuvio Live Sports](https://nuviosports.xyz/)**
 - [Sports Streams](https://sports.highfly.dev/configure)
 - [PenguPlay](https://pengu.uk/)
 - [StremVerse](https://stremverse1.alwaysdata.net)
